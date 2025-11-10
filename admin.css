@@ -1,0 +1,423 @@
+/* ========================================
+   🎨 ADMIN PANEL STYLES
+   Estilos para el panel de administración
+   con la estética de Room Coffe
+======================================== */
+
+/* Override body padding for admin page */
+body.admin-page {
+  padding-top: 70px;
+}
+
+/* Admin Main Container */
+.admin-main {
+  min-height: calc(100vh - 70px);
+  background: var(--bg-cream);
+  padding: 40px 20px;
+}
+
+.admin-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Admin Header Title (dentro del header principal) */
+.admin-header-title {
+  flex: 1;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.admin-header-title h1 {
+  margin: 0;
+  font-family: 'Dancing Script', cursive;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+/* Admin Sections */
+.admin-section {
+  background: #fff;
+  border-radius: 20px;
+  padding: 32px;
+  margin-bottom: 32px;
+  box-shadow: 0 4px 12px rgba(140, 3, 28, 0.08);
+  border: 2px solid var(--bg-light-pink);
+  transition: all 0.3s ease;
+}
+
+.admin-section:hover {
+  box-shadow: 0 6px 20px rgba(140, 3, 28, 0.12);
+  transform: translateY(-2px);
+}
+
+.admin-section-header {
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid var(--bg-light-pink);
+}
+
+.admin-section-title {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--bg-dark);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-section-title i {
+  color: var(--bg-pink);
+  font-size: 1.4rem;
+}
+
+.admin-section-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Buttons */
+.btn.primary {
+  background: var(--bg-dark);
+  color: var(--text-light);
+  border: 2px solid var(--bg-dark);
+  padding: 12px 24px;
+  font-weight: 600;
+  font-size: 1rem;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  max-width: 300px;
+}
+
+.btn.primary:hover {
+  background: var(--bg-red);
+  border-color: var(--bg-red);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(140, 3, 28, 0.3);
+}
+
+.btn.primary:active {
+  transform: translateY(0);
+}
+
+.btn.primary i {
+  font-size: 1.1rem;
+}
+
+/* Admin Header Actions */
+.admin-header-actions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+/* Nav Button (Volver al sitio) */
+.btn.nav-btn {
+  background: var(--bg-light-pink);
+  color: var(--text-dark);
+  border: 2px solid var(--bg-pink);
+  padding: 10px 20px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.btn.nav-btn:hover {
+  background: var(--bg-pink);
+  color: var(--text-light);
+  transform: translateY(-2px);
+}
+
+.btn.nav-btn.logout-btn {
+  background: var(--bg-red);
+  color: var(--text-light);
+  border-color: var(--bg-red);
+}
+
+.btn.nav-btn.logout-btn:hover {
+  background: #d63031;
+  border-color: #d63031;
+}
+
+/* Product List */
+.product-list-container {
+  margin-top: 20px;
+}
+
+.product-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 16px;
+}
+
+.product-list li {
+  background: var(--bg-cream);
+  border: 2px solid var(--bg-light-pink);
+  border-radius: 12px;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.product-list li:hover {
+  border-color: var(--bg-pink);
+  background: #fefefe;
+  transform: translateX(4px);
+  box-shadow: 0 2px 8px rgba(140, 3, 28, 0.1);
+}
+
+.product-list li .product-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.product-list li .product-name {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--bg-dark);
+  font-family: 'Poppins', sans-serif;
+}
+
+.product-list li .product-price {
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--bg-dark);
+}
+
+.product-list li .product-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.product-list li .edit,
+.product-list li .delete {
+  background: transparent;
+  border: 2px solid var(--bg-pink);
+  color: var(--bg-dark);
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.product-list li .edit:hover {
+  background: var(--bg-pink);
+  color: var(--text-light);
+  transform: translateY(-2px);
+}
+
+.product-list li .delete {
+  border-color: var(--bg-red);
+  color: var(--bg-red);
+}
+
+.product-list li .delete:hover {
+  background: var(--bg-red);
+  color: var(--text-light);
+  transform: translateY(-2px);
+}
+
+/* Empty Message */
+.empty-message {
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--text-muted);
+  font-style: italic;
+  background: var(--bg-cream);
+  border-radius: 12px;
+  border: 2px dashed var(--bg-light-pink);
+}
+
+/* Textarea */
+.admin-textarea {
+  width: 100%;
+  padding: 16px;
+  border: 2px solid var(--bg-light-pink);
+  border-radius: 12px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  color: var(--text-dark);
+  background: var(--bg-cream);
+  resize: vertical;
+  min-height: 100px;
+  transition: all 0.3s ease;
+}
+
+.admin-textarea:focus {
+  outline: none;
+  border-color: var(--bg-pink);
+  box-shadow: 0 0 0 3px rgba(242, 136, 164, 0.2);
+  background: #fff;
+}
+
+.admin-textarea::placeholder {
+  color: #999;
+}
+
+/* ========================================
+   📱 RESPONSIVE DESIGN
+======================================== */
+
+/* Tablet */
+@media (max-width: 991px) {
+  .admin-main {
+    padding: 30px 15px;
+  }
+
+  .admin-section {
+    padding: 24px;
+  }
+
+  .admin-header-title h1 {
+    font-size: 1.6rem;
+  }
+
+  .admin-section-title {
+    font-size: 1.3rem;
+  }
+
+  .product-list li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .product-list li .product-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .admin-main {
+    padding: 20px 15px;
+  }
+
+  .admin-section {
+    padding: 20px;
+    margin-bottom: 24px;
+  }
+
+  .admin-header-title {
+    display: none;
+  }
+  
+  .header-content {
+    justify-content: space-between;
+  }
+  
+  .romcoffe-logo {
+    flex: 0 0 auto;
+  }
+
+  .admin-header-actions {
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .btn.nav-btn {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .btn.nav-btn .btn-text {
+    display: none;
+  }
+  
+  .btn.nav-btn i {
+    font-size: 1.2rem;
+  }
+
+  .admin-section-title {
+    font-size: 1.2rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .btn.primary {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .product-list li {
+    padding: 12px;
+  }
+
+  .product-list li .product-name {
+    font-size: 1rem;
+  }
+
+  .product-list li .product-price {
+    font-size: 1.1rem;
+  }
+
+  .product-list li .product-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .product-list li .edit,
+  .product-list li .delete {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .admin-main {
+    padding: 15px 10px;
+  }
+
+  .admin-section {
+    padding: 16px;
+    border-radius: 15px;
+  }
+
+  .admin-section-header {
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+  }
+
+  .admin-section-title {
+    font-size: 1.1rem;
+  }
+
+  .btn.primary {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}
